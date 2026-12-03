@@ -1357,6 +1357,33 @@ const SITES = [
       "Interactive"
     ],
     "searchTerms": []
+  },
+  {
+    "id": 68,
+    "name": "BotsTest",
+    "url": "https://botstest.com/",
+    "category": "Learning",
+    "desc": {
+      "en": "Look up robot models and source-linked specifications, then explore project guides for learning robotics.",
+      "pt": "Consulte modelos de robôs e especificações com links para as fontes e explore guias de projetos para aprender robótica.",
+      "es": "Consulta modelos de robots y especificaciones con enlaces a sus fuentes, y explora guías de proyectos para aprender robótica.",
+      "fr": "Consultez des modèles de robots et des caractéristiques reliées à leurs sources, puis explorez des guides de projets pour apprendre la robotique.",
+      "de": "Schlagen Sie Robotermodelle und technische Daten mit Quellenlinks nach und entdecken Sie Projektleitfäden für die Robotik."
+    },
+    "tags": [
+      "No Sign-Up",
+      "Browser-Based",
+      "Database",
+      "Education"
+    ],
+    "searchTerms": [
+      "robotics",
+      "robot specifications",
+      "embodied AI",
+      "robótica",
+      "robotique",
+      "Robotik"
+    ]
   }
 ];
 const CATEGORIES = ["AI & Automation", "Create & Edit", "Everyday Tools", "Gaming", "Learning", "Maps & Weather", "Privacy & Security", "Rabbit Holes"];
