@@ -3,7 +3,7 @@
 A static, multilingual directory of genuinely useful, interesting and accessible websites.
 
 ## Included
-- 67 curated websites across 8 categories
+- 68 listed websites across 8 categories
 - English, Portuguese, Spanish, French and German
 - Search across names, URLs, categories, tags, descriptions and search synonyms in all supported languages
 - Category filters
@@ -42,4 +42,4 @@ The custom events deliberately avoid sending the visitor's search query to Googl
 ## Disclaimer
 Useful Websites is an independent, curated directory. The websites listed here are third-party services, and we are not responsible for their content, availability, pricing, privacy practices, or security. Not affiliated with the websites listed.
 
-Editorial review: October 2026.
+Original editorial review: October 2026.
